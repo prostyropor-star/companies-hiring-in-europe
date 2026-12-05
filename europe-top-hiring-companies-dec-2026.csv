@@ -1,0 +1,226 @@
+country,rank,company,open_roles_in_country,new_roles_30d,sample_job_title,top_location,career_site
+France,1,Groupement Mousquetaires,499,499,EMPLOYE DRIVE,"Annecy, Auvergne-Rhône-Alpes",https://jobs.smartrecruiters.com/GroupementMousquetaires
+France,2,Colisée France,438,276,Cuisinier H/F,"Bordeaux, Nouvelle-Aquitaine",https://jobs.smartrecruiters.com/ColiseeFrance
+France,3,ALTEN,407,407,Développeur Full Stack Senior Java 21 /,"Boulogne-Billancourt, IDF, F",https://jobs.smartrecruiters.com/alten
+France,4,Relais & Châteaux,283,257,SPA praticien(ne) - CDD,"Flayosc, Provence-Alpes-Côte",https://jobs.smartrecruiters.com/relaischateaux
+France,5,Sopra Steria,258,258,Développeur(euse) Full Stack Java / Reac,"Colomiers, Occitanie, FR",https://jobs.smartrecruiters.com/SopraSteria1
+France,6,Artelia,249,149,Ingénieur - Ingénieure études amont de t,"Saint-Ouen-sur-Seine, IDF, F",https://jobs.smartrecruiters.com/Artelia
+France,7,ASSYSTEM,244,171,Chargé d'affaires / Préparateur Ancrages,"Tours, Centre-Val de Loire,",https://jobs.smartrecruiters.com/assystem
+France,8,SOCOTEC,243,181,Technicien d'Inspection Electricité et L,"Guyancourt, IDF, FR",https://jobs.smartrecruiters.com/Socotec
+France,9,Magellan,241,132,Directeur de projets SAP (H/F),"Paris, IDF, FR",https://jobs.smartrecruiters.com/Magellan
+France,10,DMF Sales & Marketing,236,77,Promoteur / Promotrice merchandising (H/,"Paris, France",https://dmf.teamtailor.com/jobs
+France,11,AFTRAL,227,202,Formation TP Commun sur Route - ATM - 27,"Wasquehal, France",https://aftral.teamtailor.com/jobs
+France,12,Groupement Mousquetaires,218,141,Stagiaire Ergonomie H/F,"Vert-le-Grand, IDF, FR",https://jobs.smartrecruiters.com/GroupementMousquetaires3
+France,13,Scalian,214,129,Ingénieur Assurance Qualité Projet Logic,"Toulouse, Occitanie, FR",https://jobs.smartrecruiters.com/Scalian
+France,14,Veolia Environnement SA,204,204,Stage Conducteur Travaux & Exploitation,"Aubervilliers, IDF, FR",https://jobs.smartrecruiters.com/VeoliaEnvironnementSA
+France,15,Barrière,193,144,Responsable banquets H/F,"DEAUVILLE, Normandie, FR",https://jobs.smartrecruiters.com/barriere
+France,16,PROVALLIANCE,185,143,Coiffeur / Coiffeuse,"Paris, IDF, FR",https://jobs.smartrecruiters.com/PROVALLIANCE
+France,17,SMAC,180,22,Chargé d'affaires SAS H/F,"Couëron, Pays de la Loire, F",https://jobs.smartrecruiters.com/SMAC1
+France,18,Iliad - Free,174,118,Data Manager - Paris - H/F,"Paris, IDF, FR",https://jobs.smartrecruiters.com/Iliad-Free
+France,19,Spie batignolles,169,105,Chef d'Equipe Entretien Paysager - H/F,"Nanterre, IDF, FR",https://jobs.smartrecruiters.com/Spie-batignolles
+France,20,Talan,159,108,Data Engineer GCP - H/F - CDI,"Paris, IDF, FR",https://jobs.smartrecruiters.com/talan
+France,21,Api Restauration,150,103,Rencontrez Api Restauration à La Chapell,"Paris, France",https://apirestauration.teamtailor.com/jobs
+France,22,Inetum,148,110,CONSULTANT FONCTIONNEL CONFIRME SAGE X3,"LA CHAPELLE SUR ERDRE, FR",https://jobs.smartrecruiters.com/inetum2
+France,23,EVERIENCE,146,106,Technicien Support Applicatif H/F - Le H,"Lyon, Auvergne-Rhône-Alpes,",https://jobs.smartrecruiters.com/EVERIENCE
+France,24,MAZARS,145,78,Consultant(e) expérimenté(e) / Senior Tr,"Levallois-Perret, IDF, FR",https://jobs.smartrecruiters.com/MAZARS
+France,25,METRO/MAKRO,142,142,Equipier Commercial Univers Sec - CDD F/,"Nanterre, IDF, FR",https://jobs.smartrecruiters.com/metromakro
+Netherlands,1,VDK Groep B.V.,381,224,Contractbeheerder,Werken op afstand,https://vdkgroep.recruitee.com
+Netherlands,2,Deloitte Netherlands,258,139,HR Business Partner Tax & Legal,"Amsterdam, NH, NL",https://jobs.smartrecruiters.com/deloittenetherlands
+Netherlands,3,Dura Vermeer,169,76,Hoofdmonteur glasvezel en telecom Railin,"Utrecht, Utrecht, Nederland",https://duravermeer.recruitee.com
+Netherlands,4,BDO,151,60,Meewerkstage Corporate Finance – Tech,"Utrecht, UT, NL",https://jobs.smartrecruiters.com/BDO4
+Netherlands,5,KPMG Nederland,149,100,Manager Cybersecurity Public Sector,"Amstelveen, NH, NL",https://jobs.smartrecruiters.com/KPMGNederland
+Netherlands,6,Van Mossel Automotive Group Netherlands B.V.,132,67,Logistiek Planner,"Waalwijk, Noord-Brabant, Ned",https://vanmossel.recruitee.com
+Netherlands,7,ASVZ,131,97,"Begeleider, Abbenbroekweg 113 Rotterdam","Sliedrecht, Zuid-Holland, Ne",https://asvz.recruitee.com
+Netherlands,8,GGz Centraal,103,65,Medewerker Zorgadministratie,"Amersfoort, Utrecht, Nederla",https://ggzcentraal.recruitee.com
+Netherlands,9,Cordaan,92,58,Manager LVB+- Overtoomsehof- Amsterdam W,"Amsterdam, Noord-Holland, Ne",https://cordaan.recruitee.com
+Netherlands,10,Lely,78,67,Manager Customer Experience,"Maassluis, ZH, NL",https://jobs.smartrecruiters.com/Lely1
+Netherlands,11,VluchtelingenWerk | Vrijwilligers,75,41,Vrijwillig medewerker administratie en k,Werken op afstand,https://vluchtelingenwerkvrijwilligers.recruitee.com
+Netherlands,12,Sia,73,57,Machine learning Engineer,"Amsterdam, NH, NL",https://jobs.smartrecruiters.com/sia
+Netherlands,13,Boskalis,73,50,Meewerkstage Werkvoorbereiding Waterbouw,"Papendrecht, ZH, NL",https://jobs.smartrecruiters.com/boskalis
+Netherlands,14,Sterk in Matches B.V.,73,38,Fysiotherapeut - Fysiotherapie Stevensho,Werken op afstand,https://sterkinmatches.recruitee.com
+Netherlands,15,BAS Group,69,39,Meewerk- en Afstudeerstage Technische Be,"Veghel, Noord-Brabant, Neder",https://basgroup.recruitee.com
+Netherlands,16,Ons Tweede Thuis,69,20,Assistent begeleider EMB Sluis-Zicht Ams,"Amsterdam, Noord-Holland, Ne",https://onstweedethuis.recruitee.com
+Netherlands,17,KWS Infra,67,42,Medewerker Bronbemaling,"Buren, Gelderland, Nederland",https://kws.recruitee.com
+Netherlands,18,Baker Tilly (Netherlands) B.V.,64,35,Senior Assistant MKB Accountancy,"Utrecht, Utrecht, Nederland",https://bakertilly.recruitee.com
+Netherlands,19,aaff B.V.,63,28,Business controller,"Zwolle, Overijssel, Nederlan",https://aaff.recruitee.com
+Netherlands,20,GGZ Rivierduinen,60,33,Casemanager Dichtbijteam Leidschendam,"Leiden, Zuid-Holland, Nederl",https://rivierduinen.recruitee.com
+Netherlands,21,H&M Group,59,59,Verkoopmedewerker – Groningen (weekend/b,"Amsterdam, NH, NL",https://jobs.smartrecruiters.com/HMGroup
+Netherlands,22,Cosun,59,46,Total Rewards Expert (EU),"Steenderen, GE, NL",https://jobs.smartrecruiters.com/Cosun2
+Netherlands,23,Van Wijnen,59,35,Stage Technische Bedrijfskunde,"Heerenveen, Friesland, Neder",https://vanwijnen1.recruitee.com
+Netherlands,24,Mental Care Group,54,39,Traineeship basispsycholoog Hengelo,"Den Haag, Zuid-Holland, Nede",https://nlmentalcaregroup.recruitee.com
+Netherlands,25,Amsta,52,20,Specialistisch Begeleider | Korsakov | A,"Amsterdam, Noord-Holland, Ne",https://amsta.recruitee.com
+Spain,1,FeverUp,132,85,Account Development Associate (French Sp,Madrid,https://job-boards.greenhouse.io/feverup
+Spain,2,OBRAMAT ES,119,85,Vendedor/a en Materiales de Construcción,"Madrid, Spain",https://bmesproductionaccount.teamtailor.com/jobs
+Spain,3,Inetum,97,63,Coordinador/a técnico servicio comunicac,"Madrid, MD, ES",https://jobs.smartrecruiters.com/inetum2
+Spain,4,METRO/MAKRO,84,84,Supervisor Atención al Cliente ( Cajas),"MADRID, MADRID, ES",https://jobs.smartrecruiters.com/metromakro
+Spain,5,Primark,81,59,People & Culture Store Administrator,"Madrid, MADRID, ES",https://jobs.smartrecruiters.com/Primark
+Spain,6,T-Systems Iberia,72,55,Arquitecto/a Alfresco (m/f/d),"Granada, AN, ES",https://jobs.smartrecruiters.com/T-SystemsIberia
+Spain,7,Veolia Environnement SA,59,59,Ingeniero - Oficina de Estudios y Oferta,"Barcelona, CT, ES",https://jobs.smartrecruiters.com/VeoliaEnvironnementSA
+Spain,8,ALE-HOP,59,31,International Product Manager - Retail,"Madrid, Spain",https://alehop.teamtailor.com/jobs
+Spain,9,Ryanair Group Holdings,57,46,Agentes de Rampa - Aeropuerto de Zaragoz,"Seville Airport, ES",https://jobs.smartrecruiters.com/RyanairGroupHoldings
+Spain,10,Bjak,50,50,Full Stack Engineer,Spain,https://jobs.ashbyhq.com/bjakcareer
+Spain,11,Reclut,46,45,Mecánico maquinaria de construcción - Ex,"Murcia, Spain",https://hranalyticslab.teamtailor.com/jobs
+Spain,12,SGS,45,45,Analista de laboratorio en Suria- Contra,"Madrid, MD, ES",https://jobs.smartrecruiters.com/sgs
+Spain,13,SIXT,45,45,Rental Sales Agent (m/f/d) - Santander A,"Madrid, MD, ES",https://jobs.smartrecruiters.com/sixt
+Spain,14,Delivery Hero,43,32,Sr Finance Analyst Spain,"Barcelona, ES",https://jobs.smartrecruiters.com/deliveryhero
+Spain,15,H&M Group,42,42,Department Manager | C.C. Siam Tenerife,"Barcelona, CT, ES",https://jobs.smartrecruiters.com/HMGroup
+Spain,16,MSX International,41,39,Contact Center Agent - English speaker,"Madrid, ES",https://jobs.smartrecruiters.com/msxinternational
+Spain,17,Etam,40,32,Vendedor.a La Gavia 20h/sem (incorporaci,"Madrid, Spain",https://etam.teamtailor.com/jobs
+Spain,18,Groupe ETAM,40,32,Vendedor.a La Gavia 20h/sem (incorporaci,"Madrid, Spain",https://groupeetam.teamtailor.com/jobs
+Spain,19,Preply,39,26,Senior Product Manager - Martech,Barcelona,https://jobs.ashbyhq.com/preply
+Spain,20,Rentokil Initial,38,30,Técnico/a Control de Plagas - España,"Madrid, MD, ES",https://jobs.smartrecruiters.com/RentokilInitial1
+Spain,21,Auren Personas,37,20,HR Generalist | Sector Automoción | Pare,"Madrid, Spain",https://aurenpersonas.teamtailor.com/jobs
+Spain,22,Perk,36,26,Sales Development Representative UKI,Barcelona,https://jobs.ashbyhq.com/perk
+Spain,23,Devoteam,35,18,Desarrollador/a Cobol / AS400 (Sust. baj,"Madrid, MD, ES",https://jobs.smartrecruiters.com/devoteam
+Spain,24,Applus IDIADA,34,26,Test Engineering (Crash Lab) - Passive S,"Tarragona, CT, ES",https://jobs.smartrecruiters.com/applusidiada1
+Spain,25,Radisson Hotel Group,32,26,Loyalty & Experience Junior Specialist,"Madrid, ES",https://jobs.smartrecruiters.com/RHG
+Poland,1,Schwarz IT KG,235,235,Świąteczne Wsparcie Sklepu (umowa-zlecen,"Warszawa, PL",https://jobs.smartrecruiters.com/SchwarzITKG1
+Poland,2,Securitas,86,86,Ochrona galerii handlowej (K/M) Piaseczn,"Warsaw, Masovian Voivodeship",https://jobs.smartrecruiters.com/securitas
+Poland,3,Kronospan,76,31,Młodszy Specjalista ds. BHP (K/M),"Strzelce Opolskie, Opole Voi",https://jobs.smartrecruiters.com/Kronospan
+Poland,4,InPost,74,53,Młodszy Specjalista/ Specjalistka ds. za,"Warszawa, Województwo mazowi",https://jobs.smartrecruiters.com/InPost
+Poland,5,Tieto,59,28,Test Engineer- Tieto Tech Consulting (m/,"Szczecin, West Pomeranian Vo",https://jobs.smartrecruiters.com/Tieto2
+Poland,6,Bjak,50,50,Product Lead - AI Investing,Poland,https://jobs.ashbyhq.com/bjakcareer
+Poland,7,Software Mind,37,29,[ISO] Software Development Team Lead (.N,"Kraków, Lesser Poland Voivod",https://jobs.smartrecruiters.com/softwaremind
+Poland,8,CD PROJEKT RED,36,26,"Build Engineer, DevOps","Warsaw, Masovian Voivodeship",https://jobs.smartrecruiters.com/cdprojektred
+Poland,9,Capco,36,23,AI Security Consultant (Qatar location),Poland - Warsaw,https://job-boards.greenhouse.io/capco
+Poland,10,Huber + Suhner AG,34,33,Service Desk Specialist (f/m),"Pisary, PL",https://jobs.smartrecruiters.com/HuberSuhnerAG
+Poland,11,Radisson Hotel Group,32,23,Restaurant Supervisor,"Gdańsk, Województwo pomorski",https://jobs.smartrecruiters.com/RHG
+Poland,12,Endava,29,27,Cloud Engineer (Azure),"Warsaw, Mazovia, PL",https://jobs.smartrecruiters.com/endava
+Poland,13,Infotree Global Solutions,29,11,Program Manager,"Warsaw, Poland",https://infotreeglobalsolutions.teamtailor.com/jobs
+Poland,14,METRO/MAKRO,27,27,Przedstawiciel Handlowy HoReCa (K/M),"Warszawa, Województwo mazowi",https://jobs.smartrecruiters.com/metromakro
+Poland,15,SKELAR,25,17,Business Development Manager (Payments),Warsaw,https://jobs.ashbyhq.com/skelar
+Poland,16,JYSK,24,24,SPRZEDAWCA / SPRZEDAWCZYNI JYSK Nowy Tar,"Gdańsk, Województwo pomorski",https://jobs.smartrecruiters.com/jysk
+Poland,17,Ryanair Group Holdings,24,20,Buzz Cabin Crew Recruitment Day - Wrocla,"Wroclaw, Lower Silesia, PL",https://jobs.smartrecruiters.com/RyanairGroupHoldings
+Poland,18,NielsenIQ,24,19,Lead TA Partner- Technology,"Warsaw, 30, PL",https://jobs.smartrecruiters.com/nielseniq
+Poland,19,Flix,24,11,Data Engineer,Warsaw,https://job-boards.greenhouse.io/flix
+Poland,20,Miratech,23,21,Junior Data Engineer (Azure Databricks),"Warsaw, Masovian Voivodeship",https://jobs.smartrecruiters.com/miratech1
+Poland,21,Bertelsmann-Jobs,23,20,Senior Sales Consultant,"Plewiska, PL",https://jobs.smartrecruiters.com/Bertelsmann-Jobs
+Poland,22,Commerzbank AG – Poland,22,11,AI Model Governance and Validation Speci,"Łódź, PL",https://commerzbank-poland.breezy.hr
+Poland,23,Inter IKEA Group,21,13,"Business Developer, Category Area Food","Orla, PL",https://jobs.smartrecruiters.com/InterIKEAGroup
+Poland,24,Sigma Software,20,9,Technical Business Analyst (AdTech Platf,"Warsaw, Masovian Voivodeship",https://jobs.smartrecruiters.com/sigmasoftware2
+Poland,25,ICEYE,17,14,Engineering Operations Coordinator,Warsaw,https://jobs.ashbyhq.com/iceye
+Sweden,1,AFRY,188,166,Senior IT Projektledare,"Stockholm, Stockholm County,",https://jobs.smartrecruiters.com/afry
+Sweden,2,Active Academy,141,141,Ledare Djungelgympa - Sprid rörelseglädj,"Norrköping, Sweden",https://ssa.teamtailor.com/jobs
+Sweden,3,Capio,132,112,Psykolog till Capio Vårdcentral Axess –,"Stockholm, Sweden",https://capiosverigeab.teamtailor.com/jobs
+Sweden,4,Centio,78,77,BAS-P,"Vällingby, Sweden",https://centio.teamtailor.com/jobs
+Sweden,5,Attendo Sverige,73,65,Fysioterapeut till södra Gotland 70-100%,"Stockholm, Sweden",https://attendosverige.teamtailor.com/jobs
+Sweden,6,Vattenfall,72,69,Director IT - Vattenfall Värme,"Solna, Stockholm County, SE",https://jobs.smartrecruiters.com/Vattenfall
+Sweden,7,NCC,66,55,Beläggningsarbetare till NCC Asphalt,"Luleå, Norrbotten County, SE",https://jobs.smartrecruiters.com/ncc
+Sweden,8,Boxflow,63,36,Praktik inom rekrytering & bemanning,"Klippan, Sweden",https://boxflow.teamtailor.com/jobs
+Sweden,9,Bjak,50,50,Full Stack Engineer,Sweden,https://jobs.ashbyhq.com/bjakcareer
+Sweden,10,Bemannia,49,42,Rekryterare inom IT till Bemannias huvud,"Göteborg, Sweden",https://bemannia.teamtailor.com/jobs
+Sweden,11,Securitas,48,48,Instruktör/Brandskyddstekniker till Secu,"Stockholm, Stockholm County,",https://jobs.smartrecruiters.com/securitas
+Sweden,12,Forenede Care,45,34,Aktiv kvinna på Lidingö söker vikarier (,"Uppsala, Sweden",https://forenadecare.teamtailor.com/jobs
+Sweden,13,ISS World Services A/S,44,41,Lokalvårdare,"Stockholm, Stockholm County,",https://jobs.smartrecruiters.com/ISSWorldServicesAS
+Sweden,14,Legora AB,43,22,People Advisor,Stockholm HQ,https://jobs.ashbyhq.com/legora
+Sweden,15,Deloitte,38,35,ERP Project Manager,"Stockholm, Stockholms län, S",https://jobs.smartrecruiters.com/deloittenordic
+Sweden,16,Agito Sverige AB,33,18,Verksamhetschef till större äldreboende,"Stockholm, Sweden",https://agitosverige.teamtailor.com/jobs
+Sweden,17,Elite Hotels,32,19,Vaktmästare till Elite Plaza Hotel och E,"Kiruna, Sweden",https://elitehotels.teamtailor.com/jobs
+Sweden,18,Doktor.se,32,18,Senior Platform Engineer,"Stockholm, Sweden",https://doktor.teamtailor.com/jobs
+Sweden,19,AniCura Group,31,23,Vill du jobba som TF veterinär hos AniCu,"Kalmar, Sweden",https://anicuraglobal.teamtailor.com/jobs
+Sweden,20,Face2face Sverige,30,14,Vi söker säljare i Örebro,"Gothenburg, Sweden",https://face2face-sverige.teamtailor.com/jobs
+Sweden,21,Bustos Konsulttjänster AB,29,28,Entreprenadingenör till större bostadspr,"Johanneshov, Sweden",https://bustoskonsulttjanster-1746019372.teamtailor.com/jobs
+Sweden,22,Ersta diakoni,27,25,Sjuksköterska till Ersta diakoni äldrebo,"Stockholm, Sweden",https://erstadiakoni.teamtailor.com/jobs
+Sweden,23,Tandem Health,27,13,Talent Partner - Stockholm,Stockholm,https://jobs.ashbyhq.com/tandem-health
+Sweden,24,Tieto,26,18,Senior Atlassian Consultant - Tieto Tech,"Solna, SE",https://jobs.smartrecruiters.com/Tieto2
+Sweden,25,Ramboll,23,23,Director of Business Area - Energy Swede,"Stockholm, SE",https://jobs.smartrecruiters.com/ramboll3
+Belgium,1,BESIX,117,66,Werkvoorbereider - Civiele Werken - Limb,"Brussels, Brussels, BE",https://jobs.smartrecruiters.com/besix
+Belgium,2,Schwarz IT KG,73,73,Winkelbediende Lubbeek,"Merelbeke, BE",https://jobs.smartrecruiters.com/SchwarzITKG1
+Belgium,3,Sia,72,50,Senior Consultant in HR and Change,"Brussels, BE",https://jobs.smartrecruiters.com/sia
+Belgium,4,JYSK,50,50,Verkoopmedewerker (Parttime) |,"Roeselare, Vlaanderen, BE",https://jobs.smartrecruiters.com/jysk
+Belgium,5,Clinique Saint-Jean - Kliniek Sint-Jan,34,27,Schrijnwerker (m/v/x),"Bruxelles, Bruxelles, BE",https://jobs.smartrecruiters.com/CliniqueSaint-Jean
+Belgium,6,Inetum,33,28,Senior IT Infrastructure Project Manager,"Mechelen, BE",https://jobs.smartrecruiters.com/inetum2
+Belgium,7,Fieldside,29,28,Freelance Data Protection Officer (DPO),"Brussels, Brussels Hoofdsted",https://fieldside.recruitee.com
+Belgium,8,TUC RAIL,29,20,Medior/Senior Security Engineer,"Brussels, Brussels Capital,",https://jobs.smartrecruiters.com/InfrabelNV-Prod2
+Belgium,9,Scalian,26,12,Business Analyst (M/F),"Charleroi, BE",https://jobs.smartrecruiters.com/Scalian
+Belgium,10,Securitas,25,25,Product Specialist,"Machelen, Flanders, BE",https://jobs.smartrecruiters.com/securitas
+Belgium,11,Sopra Steria,23,23,Consultant – Business & IT Consultancy,"Brussels, BE",https://jobs.smartrecruiters.com/SopraSteria1
+Belgium,12,Aikido Security,18,15,Office Cat 🐱,"Ghent, Oost-Vlaanderen, Belg",https://aikidosecurity.recruitee.com
+Belgium,13,Netcompany,17,12,Telecom and Data Centre Consultant,"Brussels, Brussels, BE",https://jobs.smartrecruiters.com/netcompany1
+Belgium,14,Hasco NV,17,11,Freelance Sales Partner Residentieel Vas,"Hasselt, Vlaams Gewest, Belg",https://hascoinvest.recruitee.com
+Belgium,15,H&M Group,16,16,Sales Advisor 24h (CDD) - Messancy,"Bruxelles, Bruxelles, BE",https://jobs.smartrecruiters.com/HMGroup
+Belgium,16,Radisson Hotel Group,16,11,Food & Beverage Supervisor,"Brussels, BE",https://jobs.smartrecruiters.com/RHG
+Belgium,17,Cosun,15,14,Opérateur Emballage,"Poperinge, Vlaanderen, BE",https://jobs.smartrecruiters.com/Cosun2
+Belgium,18,Spektrum,15,14,Cloud Acceleration Coordinator,"Brussels, Belgium",https://job-boards.greenhouse.io/spektrum
+Belgium,19,Locinox,15,13,Manufacturing Engineer,"Waregem, Vlaanderen, BE",https://jobs.smartrecruiters.com/Locinox
+Belgium,20,STOW Group,15,9,Project Coordinator,"Spiere-Helkijn, Vlaanderen,",https://jobs.smartrecruiters.com/stowgroup
+Belgium,21,Picanol Group,15,4,Technicien en électrotechnique expérimen,"Ieper, Vlaams Gewest, BE",https://jobs.smartrecruiters.com/PicanolGroup
+Belgium,22,SGS,14,14,"Commercieel Manager Oil, Gas & Chemicals","Antwerpen, Vlaanderen, BE",https://jobs.smartrecruiters.com/sgs
+Belgium,23,Life Outdoor Living International B.V.,14,14,Filiaalmanager Kalmthout,"Kalmthout, Vlaams-Brabant, B",https://lifeoutdoorliving.recruitee.com
+Belgium,24,REXEL,14,11,Stage - Ingénieur(e) en automatisation d,"Asse, Vlaanderen, BE",https://jobs.smartrecruiters.com/rexel1
+Belgium,25,Cronos Europa,14,11,AI/ML Platform Engineer,"Brussels, BE",https://cronoseuropa.breezy.hr
+Italy,1,Cigierre Spa,289,167,Supervisore di Prodotto - Pizzikotto,"Milano, Italia",https://cigierrecompagniageneraleristorazione-1741682069.teamtailor.com/jobs
+Italy,2,Eventus,150,150,Coordinatore/trice ufficio commerciale o,"Vicenza, Italy",https://dmm.teamtailor.com/jobs
+Italy,3,AIR,106,105,Addetto/a all'informazione per eventi pr,"Roma, Italy",https://air.teamtailor.com/jobs
+Italy,4,F&F,96,96,Responsabile commerciale con portafoglio,"Roma, Italy",https://libra.teamtailor.com/jobs
+Italy,5,Max Mara Fashion Group,87,47,Sales Operations Account Specialist,"Reggio Emilia, Emilia-Romagn",https://jobs.smartrecruiters.com/maxmarafashiongroup
+Italy,6,Twins,72,72,Addetto/a vendita assistita dispositivi,"Cassino, Italy",https://eco.teamtailor.com/jobs
+Italy,7,Relais & Châteaux,65,53,Commis di cucina - VOCE Aimo e Nadia,"Polignano a Mare, Puglia, IT",https://jobs.smartrecruiters.com/relaischateaux
+Italy,8,Primark,65,32,Addetto alle vendite | Categorie Protett,"Verona, IT",https://jobs.smartrecruiters.com/Primark
+Italy,9,fiver,50,50,Operatore/trice telefonico/a per assiste,"Brescia, Italy",https://five.teamtailor.com/jobs
+Italy,10,"Il Gabbiano, Società Cooperativa Sociale - ONLUS",49,34,"A.S.A. - ""Fondazione Gambara Tavelli Onl","Pontevico (BS), IT",https://il-gabbiano-societa-cooperativa-sociale-onlus.breezy.hr
+Italy,11,Satispay,32,20,Senior Financial Accountant,"Milan, Italy",https://jobs.ashbyhq.com/satispay
+Italy,12,Bricocenter Italia,31,19,Stage Addetta/o alla Vendita,"Lucca, Italy",https://bricocenteritalia.teamtailor.com/jobs
+Italy,13,METRO/MAKRO,30,30,TELESELLER,"San Donato Milanese, Lombard",https://jobs.smartrecruiters.com/metromakro
+Italy,14,JYSK,25,25,Vice Store Manager 40h - Udine Città Fie,"Locorotondo, Puglia, IT",https://jobs.smartrecruiters.com/jysk
+Italy,15,Auberge Collection,25,22,Commis de Rang | Seasonal,"Firenze, Toscana, IT",https://jobs.smartrecruiters.com/AubergeCollection
+Italy,16,SumUp,25,21,Agente di commercio / Procacciatore (P.,"Milan, Italy",https://job-boards.greenhouse.io/sumup
+Italy,17,Radisson Hotel Group,25,12,Front Office Supervisor - Radisson Blu M,"Milano, IT",https://jobs.smartrecruiters.com/RHG
+Italy,18,Kiabi,24,18,STAGE EXTRACURRICULARE KIABI LASTRA A SI,"Pesaro, Pesaro, IT",https://jobs.smartrecruiters.com/KIABI
+Italy,19,Delivery Hero,23,18,Regional Head of MFCs (Micro Fulfillment,"Milano, IT",https://jobs.smartrecruiters.com/deliveryhero
+Italy,20,AniCura Group,23,14,Tecnico Veterinario (VA),"Milano, Italy",https://anicuraglobal.teamtailor.com/jobs
+Italy,21,Boggi Milano,21,12,Sales Advisor - FT - Trieste,"Milano, Lombardia, Italy",https://boggimilano.recruitee.com
+Italy,22,SMCP,20,10,Sales Assistant FT 20H (Contratto Tempor,"Rome, Lazio, IT",https://jobs.smartrecruiters.com/SMCP
+Italy,23,EVERIENCE,17,14,Sistemista Junior - Pomezia,"Pomezia, Lazio, IT",https://jobs.smartrecruiters.com/EVERIENCE
+Italy,24,Kanadevia Inova,17,14,Progettista Tecnico Impianti - tendering,"Milano, Lombardia, IT",https://jobs.smartrecruiters.com/kanadeviainova
+Italy,25,MioDottore,17,10,Commerciale Bari,Rome,https://jobs.ashbyhq.com/miodottore
+Ireland,1,SPAR,61,37,"Deli Assistant (Part Time), Flexi, Shann","Limerick, County Limerick, M",https://sparcareers.recruitee.com
+Ireland,2,MongoDB,58,43,"2027 - Software Engineer Intern, Dublin","Dublin, Ireland",https://job-boards.greenhouse.io/mongodb
+Ireland,3,Bjak,48,48,Full Stack Engineer,Ireland,https://jobs.ashbyhq.com/bjakcareer
+Ireland,4,Stripe,47,24,"Account Executive, Commercial Scaled Gro",Dublin,https://job-boards.greenhouse.io/stripe
+Ireland,5,Primark,43,36,TEAM MANAGER,"Dublin, IE",https://jobs.smartrecruiters.com/Primark
+Ireland,6,BOYLE Sports,43,36,Customer Service Assistant - Ballybane P,"Dundalk, Ireland",https://boylesports.teamtailor.com/jobs
+Ireland,7,Version 1,42,32,Service Designer,"Dublin, County Dublin, IE",https://jobs.smartrecruiters.com/version1
+Ireland,8,Junior Adventures Group,42,29,Afterschool Childcare Coordinator Culmul,"Cork, CO, IE",https://jobs.smartrecruiters.com/junioradventuresgroup
+Ireland,9,MACE Ireland,32,21,Shop Assistant (Full-Time),"Cork City Centre, County Cor",https://macecareers.recruitee.com
+Ireland,10,Ryanair Group Holdings,30,20,Junior Sim Engineer,"Swords, Dublin, IE",https://jobs.smartrecruiters.com/RyanairGroupHoldings
+Ireland,11,AbbVie,24,24,Drug Product Operations Support Lead,"Sligo, SO, IE",https://jobs.smartrecruiters.com/abbvie
+Ireland,12,LinkedIn,24,19,Talent Account Executive - Talent Soluti,"Dublin, County Dublin, IE",https://jobs.smartrecruiters.com/linkedin3
+Ireland,13,SpaceX_Global,23,17,"AI Tutor, Applied Math - Temporary","Dublin, Ireland",https://job-boards.greenhouse.io/spacexglobal
+Ireland,14,Notion,23,16,Outcomes Architect Manager,"Dublin, Ireland",https://jobs.ashbyhq.com/notion
+Ireland,15,EUROSPAR Ireland,22,15,Night Time Supervisor - Hartstown - Part,"Drogheda, Co. Louth, Leinste",https://eurosparcareers.recruitee.com
+Ireland,16,Egis Group,20,20,Residential Engineer- Senior Residential,"Dublin, County Dublin, IE",https://jobs.smartrecruiters.com/EgisGroup
+Ireland,17,Toast,20,13,Android Software Engineer,"Dublin, Ireland",https://job-boards.greenhouse.io/toast
+Ireland,18,Fin,20,11,"Account Executive, Commercial (Arabic)","Dublin, Ireland",https://job-boards.greenhouse.io/intercom
+Ireland,19,AECOM,17,17,Senior Geotechnical Engineer,"Dublin, IE",https://jobs.smartrecruiters.com/aecom2
+Ireland,20,Frasers Group,17,11,Temporary Part Time Sales Assistant,"Dublin 1, County Dublin, IE",https://jobs.smartrecruiters.com/frasersgroup
+Ireland,21,WSH Group,16,16,Catering Store Supervisor,"Dublin, IE",https://jobs.smartrecruiters.com/wshgroup
+Ireland,22,Elastic,16,10,"Director of Product Management, Observab",Ireland,https://job-boards.greenhouse.io/elastic
+Ireland,23,Ethos,15,9,Senior Project Engineer - Electrical (En,"Dublin, Ireland",https://ethos.teamtailor.com/jobs
+Ireland,24,Anduril Industries,15,7,2027 Early Career Electrical Engineer,"Dublin, Dublin, Ireland",https://job-boards.greenhouse.io/andurilindustries
+Ireland,25,Ramboll,14,14,Ecology Regional Lead - Ireland,"Dublin, IE",https://jobs.smartrecruiters.com/ramboll3
+Denmark,1,Ramboll,61,61,Projekt- og teamleder til vand- og klima,"Aarhus N, DK",https://jobs.smartrecruiters.com/ramboll3
+Denmark,2,GML A/S,29,16,Transport- & Lageransvarlig til Foresco,"Kolding, Denmark",https://gmlhr.teamtailor.com/jobs
+Denmark,3,Netcompany,19,18,Accounting Manager,"Copenhagen, DK",https://jobs.smartrecruiters.com/netcompany1
+Denmark,4,AFRY,18,15,Sector Lead Architecture - Energy,"Herlev, DK",https://jobs.smartrecruiters.com/afry
+Denmark,5,Deloitte,17,14,Experienced and Independent Finance Cont,"København, DK",https://jobs.smartrecruiters.com/deloittenordic
+Denmark,6,Awaze,17,11,Affiliate Manager,"Aarhus, Denmark",https://awaze.teamtailor.com/jobs
+Denmark,7,Amploy AS,16,15,Warehouse Worker/Forklift Driver (Lagerm,"Copenhagen, Denmark",https://amploy.teamtailor.com/jobs
+Denmark,8,Red Bull,14,14,Salgskonsulent Off Premise – København K,"Copenhagen, DK",https://jobs.smartrecruiters.com/RedBull
+Denmark,9,Trustpilot,14,13,Account Executive Mid Market - Spain,Copenhagen,https://job-boards.greenhouse.io/trustpilot
+Denmark,10,Trackman A/S,13,9,Product designer - Indoor Golf,"Hørsholm, Sjælland, Denmark",https://trackman.recruitee.com
+Denmark,11,Teton.ai,13,9,Strategy & Operations Manager/Associate,Copenhagen,https://jobs.ashbyhq.com/teton
+Denmark,12,AniCura Group,13,7,Dyrlæge søges til dynamisk team,"København, Denmark",https://anicuraglobal.teamtailor.com/jobs
+Denmark,13,JYSK,12,12,Sælger til JYSK i Ishøj,"Aarhus, DK",https://jobs.smartrecruiters.com/jysk
+Denmark,14,Vattenfall,12,12,Service Tekniker til Horns Rev 3,"Kolding, DK",https://jobs.smartrecruiters.com/Vattenfall
+Denmark,15,BEUMER Group,12,10,Industrial Robotics & Automation Enginee,"Aarhus, DK",https://jobs.smartrecruiters.com/BEUMERGroup1
+Denmark,16,Birn+Partners,12,7,"Produktionschef/ Head of Department, Com","Herning, Denmark",https://birnpartners.teamtailor.com/jobs
+Denmark,17,TransPerfect,11,4,Freelance English into Portuguese (Brazi,Remote job,https://transperfect.recruitee.com
+Denmark,18,SAP IT Business Systeme,10,10,Expert Adoption Strategy Manager - AI Ex,"All cities, DK",https://jobs.smartrecruiters.com/SAPITBusinessSysteme
+Denmark,19,United Capital,10,10,Ejendomsanalytiker,"Copenhagen, Denmark",https://job-boards.greenhouse.io/unitedcapital
+Denmark,20,Colosseum Tandlægerne,10,7,Klinikassistent Dragør,"Varde, Denmark",https://colosseumklinikken.teamtailor.com/jobs
+Denmark,21,NCC,9,8,Kalkulatør til funderingsprojekter søges,"Søborg, DK",https://jobs.smartrecruiters.com/ncc
+Denmark,22,Too Good To Go,9,5,Senior Data Platform Engineer,"Copenhagen, Denmark",https://jobs.ashbyhq.com/toogoodtogo
+Denmark,23,BearingPoint Denmark,8,8,Project Manager with AI curiosity,"København, Denmark",https://bearingpointdenmark-1740562169.teamtailor.com/jobs
+Denmark,24,Dansk Industri,8,7,Konsulent med flair for politisk interes,"København, Denmark",https://danskindustri.teamtailor.com/jobs
+Denmark,25,AIRE Ancient Baths,8,6,Receptionist,"Copenhagen, Denmark",https://aireancientbath.teamtailor.com/jobs

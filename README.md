@@ -261,6 +261,11 @@ Top 25: [companies hiring in Ireland](https://prostyropor-star.github.io/compani
 
 Top 25: [companies hiring in Denmark](https://prostyropor-star.github.io/companies-hiring-now/denmark.html)
 
+## Download the data (free)
+
+- CSV in this repo: [europe-top-hiring-companies-dec-2026.csv](europe-top-hiring-companies-dec-2026.csv) (top 25 per country)
+- Kaggle: [Top Hiring Companies in Europe Dec 2026](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-in-europe-dec-2026)
+
 ## How this list is made
 
 Read from the public job feeds of 34,000+ company career sites (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee, Teamtailor and more). Roles posted in the last 60 days, counted per country. Staffing agencies and job boards are excluded.
